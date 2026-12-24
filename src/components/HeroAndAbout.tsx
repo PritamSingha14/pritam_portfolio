@@ -270,8 +270,8 @@ export default function HeroAndAbout({ theme }: HeroAndAboutProps) {
                     className="w-full h-full object-cover grayscale contrast-110"
                   />
                   <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/70 to-transparent flex items-center justify-between text-white font-mono-tech text-[10px] uppercase tracking-[0.18em]">
-                    <span>Pritam K. Singha</span>
-                    <span>Day Mode</span>
+                    <span>Pritam Kumar Singha</span>
+                    <span>Light Mode</span>
                   </div>
                 </div>
 
@@ -294,8 +294,8 @@ export default function HeroAndAbout({ theme }: HeroAndAboutProps) {
                     }}
                   />
                   <div className="absolute inset-x-0 bottom-0 p-4 flex items-center justify-between text-white font-mono-tech text-[10px] uppercase tracking-[0.18em]">
-                    <span>After Dark</span>
-                    <span className="text-[var(--accent)]">Night Mode</span>
+                    <span>Pritam Kumar Singha</span>
+                    <span className="text-[var(--accent)]">Dark Mode</span>
                   </div>
                 </div>
               </div>
